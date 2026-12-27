@@ -1,0 +1,17 @@
+# Proprietary firmware, unpacked payloads, and build outputs (never commit)
+data/
+build/
+out/
+.local/
+*.DAT
+*.dat
+*.bin
+*.BIN
+*.JSN
+*.jsn
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
